@@ -2,9 +2,6 @@
 
 # ⛏️ Türkiye Maden Vizyonu ve Strateji Külliyatı
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Scope: Turkey](https://img.shields.io/badge/Kapsam-Türkiye%20Madenleri-red?style=for-the-badge)](https://github.com/arch-yunus/Madencilik-4.0-TR)
